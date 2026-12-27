@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+runs/
+models.json
+memory.json
+memory.tmp
+my-notes/
+.claude/

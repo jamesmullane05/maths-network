@@ -1,0 +1,248 @@
+{
+ "dbc083c443398eaf": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "Sort this request into one group.\n- fractions\n- percentages (including discounts and interest)\n- ratio (including proportion and mixing)\n- area (of shapes)\n- money (prices, change and budgets)\n- something else: any other maths topic such as algebra, any other school subject, anything that is not a worksheet, or text that makes no sense\n\nRequest: 'Please make a class 6 worksheet with 4 questions on fractions, about cooking.'",
+  "reply": {
+   "group": "fractions"
+  }
+ },
+ "0ef3ad568e166b9d": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "A teacher asks: 'Please make a class 6 worksheet with 4 questions on fractions, about cooking.'\nPlan a maths worksheet about fractions. Give 'asked_for', the number of questions the teacher asked for (0 if they did not say); the school level in the teacher's own words; a short everyday theme for the word problems, using the teacher's theme if they gave one; and a title.",
+  "reply": {
+   "asked_for": 4,
+   "level": "Class 6",
+   "theme": "Cooking",
+   "title": "Fraction Fun in the Kitchen"
+  }
+ },
+ "9a3afd67b7c6aeee": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "Solve this maths problem:\nA shop packs 15 pencils in each box. How many pencils are in 5 boxes?\n\nFirst say in one short sentence what to do. Then give 'working': the whole calculation as one arithmetic expression, starting from the numbers in the question. Examples: a $40 item with 10% off costs 40 * (1 - 10/100). 3 items at $4 paid with $20 leave 20 - 3 * 4. Use only numbers, + - * / and brackets.",
+  "reply": {
+   "plan": "Multiply the number of pencils per box by the number of boxes.",
+   "working": "15 * 5"
+  }
+ },
+ "5dc48b0c1978e63c": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "Sort this request into one group.\n- fractions\n- percentages (including discounts and interest)\n- ratio (including proportion and mixing)\n- area (of shapes)\n- money (prices, change and budgets)\n- something else: any other maths topic such as algebra, any other school subject, anything that is not a worksheet, or text that makes no sense\n\nRequest: 'Please make a class 7 worksheet with 3 questions on ratio, about mixing paint.'",
+  "reply": {
+   "group": "ratio"
+  }
+ },
+ "e4c92419c37445ad": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "A teacher asks: 'Please make a class 7 worksheet with 3 questions on ratio, about mixing paint.'\nPlan a maths worksheet about ratio. Give 'asked_for', the number of questions the teacher asked for (0 if they did not say); the school level in the teacher's own words; a short everyday theme for the word problems, using the teacher's theme if they gave one; and a title.",
+  "reply": {
+   "asked_for": 3,
+   "level": "Class 7",
+   "theme": "mixing paint",
+   "title": "Paint Mix-Up: A Ratio Adventure"
+  }
+ },
+ "31845d8ee1424665": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "Solve this maths problem:\nPaint is mixed using 4 tins of red and 8 of blue. How many tins is that in total?\n\nFirst say in one short sentence what to do. Then give 'working': the whole calculation as one arithmetic expression, starting from the numbers in the question. Examples: a $40 item with 10% off costs 40 * (1 - 10/100). 3 items at $4 paid with $20 leave 20 - 3 * 4. Use only numbers, + - * / and brackets.",
+  "reply": {
+   "plan": "Add the number of red tins and blue tins together.",
+   "working": "4 + 8"
+  }
+ },
+ "9a0aa5fa04e2adb7": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "Solve this maths problem:\nPaint is mixed using 5 tins of red and 10 of blue. How many tins is that in total?\n\nFirst say in one short sentence what to do. Then give 'working': the whole calculation as one arithmetic expression, starting from the numbers in the question. Examples: a $40 item with 10% off costs 40 * (1 - 10/100). 3 items at $4 paid with $20 leave 20 - 3 * 4. Use only numbers, + - * / and brackets.",
+  "reply": {
+   "plan": "Add the number of red tins and blue tins together.",
+   "working": "5 + 10"
+  }
+ },
+ "0900c1cd9fd5e63c": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "Solve this maths problem:\nPaint is mixed using 6 tins of red and 12 of blue. How many tins is that in total?\n\nFirst say in one short sentence what to do. Then give 'working': the whole calculation as one arithmetic expression, starting from the numbers in the question. Examples: a $40 item with 10% off costs 40 * (1 - 10/100). 3 items at $4 paid with $20 leave 20 - 3 * 4. Use only numbers, + - * / and brackets.",
+  "reply": {
+   "plan": "Add the number of red and blue tins together.",
+   "working": "6 + 12"
+  }
+ },
+ "1e3507cb8b1218df": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "Solve this maths problem:\nPaint is mixed using 7 tins of red and 14 of blue. How many tins is that in total?\n\nFirst say in one short sentence what to do. Then give 'working': the whole calculation as one arithmetic expression, starting from the numbers in the question. Examples: a $40 item with 10% off costs 40 * (1 - 10/100). 3 items at $4 paid with $20 leave 20 - 3 * 4. Use only numbers, + - * / and brackets.",
+  "reply": {
+   "plan": "Add the number of red and blue tins together.",
+   "working": "7 + 14"
+  }
+ },
+ "ed2c7d846f5b47b2": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "Solve this maths problem:\nPaint is mixed using 8 tins of red and 16 of blue. How many tins is that in total?\n\nFirst say in one short sentence what to do. Then give 'working': the whole calculation as one arithmetic expression, starting from the numbers in the question. Examples: a $40 item with 10% off costs 40 * (1 - 10/100). 3 items at $4 paid with $20 leave 20 - 3 * 4. Use only numbers, + - * / and brackets.",
+  "reply": {
+   "plan": "Add the number of red and blue tins together.",
+   "working": "8 + 16"
+  }
+ },
+ "ec9ec3cd0399013e": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "Solve this maths problem:\nA rectangular garden is 28 m long and 9 m wide. What is its area in square metres?\n\nFirst say in one short sentence what to do. Then give 'working': the whole calculation as one arithmetic expression, starting from the numbers in the question. Examples: a $40 item with 10% off costs 40 * (1 - 10/100). 3 items at $4 paid with $20 leave 20 - 3 * 4. Use only numbers, + - * / and brackets.",
+  "reply": {
+   "plan": "Multiply the length by the width to find the area.",
+   "working": "28 * 9"
+  }
+ },
+ "59b4b871ce9d76dd": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "Write 6 different maths word problems about fractions for Class 6 students. Theme: Cooking. Attempt 1.\nEach must have exactly one numerical answer and contain every number needed to solve it. State clearly what the answer should be measured in, and use that same unit in the working (for example pounds, not pence).\n'working' is the arithmetic that gives the answer, using only numbers, + - * / and brackets, for example (3/4) * 20. No words, units, % or = signs.\nIf a question asks how many whole things there are, such as people, cakes or tins, choose numbers so that the answer is a whole number.",
+  "reply": {
+   "questions": [
+    {
+     "question": "A recipe calls for 3/4 cup of sugar. If you want to make half of the recipe, how many cups of sugar are needed?",
+     "working": "(3/4) * (1/2)"
+    },
+    {
+     "question": "A cake needs 2/3 cup of milk. If you have 4 cups of milk, how many cakes can you make?",
+     "working": "4 / (2/3)"
+    },
+    {
+     "question": "A pancake mix requires 1/5 cup of flour per serving. How many cups of flour are needed for 6 servings?",
+     "working": "6 * (1/5)"
+    },
+    {
+     "question": "A recipe uses 3/8 cup of oil. If you want to make 4 times the recipe, how many cups of oil are needed?",
+     "working": "(3/8) * 4"
+    },
+    {
+     "question": "A batch of cookies uses 1/4 cup of chocolate chips. If you have 3 cups of chocolate chips, how many batches can you make?",
+     "working": "3 / (1/4)"
+    },
+    {
+     "question": "A soup recipe needs 2/5 cup of broth. How many cups of broth are needed for 5 servings?",
+     "working": "5 * (2/5)"
+    }
+   ]
+  }
+ },
+ "ee97adc2ae674c22": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "Solve this maths problem:\nA recipe calls for 3/4 cup of sugar. If you want to make half of the recipe, how many cups of sugar are needed?\n\nFirst say in one short sentence what to do. Then give 'working': the whole calculation as one arithmetic expression, starting from the numbers in the question. Examples: a $40 item with 10% off costs 40 * (1 - 10/100). 3 items at $4 paid with $20 leave 20 - 3 * 4. Use only numbers, + - * / and brackets.",
+  "reply": {
+   "plan": "Multiply 3/4 by 1/2 to find half of the sugar amount.",
+   "working": "3/4 * 1/2"
+  }
+ },
+ "7d92259e99975662": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "Solve this maths problem:\nA cake needs 2/3 cup of milk. If you have 4 cups of milk, how many cakes can you make?\n\nFirst say in one short sentence what to do. Then give 'working': the whole calculation as one arithmetic expression, starting from the numbers in the question. Examples: a $40 item with 10% off costs 40 * (1 - 10/100). 3 items at $4 paid with $20 leave 20 - 3 * 4. Use only numbers, + - * / and brackets.",
+  "reply": {
+   "plan": "Divide the total milk by the milk needed per cake.",
+   "working": "4 / (2/3)"
+  }
+ },
+ "48c02d876cdbde12": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "Solve this maths problem:\nA pancake mix requires 1/5 cup of flour per serving. How many cups of flour are needed for 6 servings?\n\nFirst say in one short sentence what to do. Then give 'working': the whole calculation as one arithmetic expression, starting from the numbers in the question. Examples: a $40 item with 10% off costs 40 * (1 - 10/100). 3 items at $4 paid with $20 leave 20 - 3 * 4. Use only numbers, + - * / and brackets.",
+  "reply": {
+   "plan": "Multiply the amount of flour per serving by the number of servings.",
+   "working": "1/5 * 6"
+  }
+ },
+ "9d1d17b2f874b57c": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "Solve this maths problem:\nA recipe uses 3/8 cup of oil. If you want to make 4 times the recipe, how many cups of oil are needed?\n\nFirst say in one short sentence what to do. Then give 'working': the whole calculation as one arithmetic expression, starting from the numbers in the question. Examples: a $40 item with 10% off costs 40 * (1 - 10/100). 3 items at $4 paid with $20 leave 20 - 3 * 4. Use only numbers, + - * / and brackets.",
+  "reply": {
+   "plan": "Multiply the amount of oil in the original recipe by 4.",
+   "working": "3/8 * 4"
+  }
+ },
+ "acd3c5e04e1c1b40": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "Solve this maths problem:\nA batch of cookies uses 1/4 cup of chocolate chips. If you have 3 cups of chocolate chips, how many batches can you make?\n\nFirst say in one short sentence what to do. Then give 'working': the whole calculation as one arithmetic expression, starting from the numbers in the question. Examples: a $40 item with 10% off costs 40 * (1 - 10/100). 3 items at $4 paid with $20 leave 20 - 3 * 4. Use only numbers, + - * / and brackets.",
+  "reply": {
+   "plan": "Divide total chocolate chips by amount per batch.",
+   "working": "3 / (1/4)"
+  }
+ },
+ "b249351659e8d98e": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "Solve this maths problem:\nA soup recipe needs 2/5 cup of broth. How many cups of broth are needed for 5 servings?\n\nFirst say in one short sentence what to do. Then give 'working': the whole calculation as one arithmetic expression, starting from the numbers in the question. Examples: a $40 item with 10% off costs 40 * (1 - 10/100). 3 items at $4 paid with $20 leave 20 - 3 * 4. Use only numbers, + - * / and brackets.",
+  "reply": {
+   "plan": "Multiply the amount of broth per serving by the number of servings.",
+   "working": "2/5 * 5"
+  }
+ },
+ "5af60b3550e8dcb6": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "Write 5 different maths word problems about ratio for Class 7 students. Theme: mixing paint. Attempt 1.\nEach must have exactly one numerical answer and contain every number needed to solve it. State clearly what the answer should be measured in, and use that same unit in the working (for example pounds, not pence).\n'working' is the arithmetic that gives the answer, using only numbers, + - * / and brackets, for example (3/4) * 20. No words, units, % or = signs.\nIf a question asks how many whole things there are, such as people, cakes or tins, choose numbers so that the answer is a whole number.",
+  "reply": {
+   "questions": [
+    {
+     "question": "A painter mixes blue and yellow paint in the ratio 3:2. If the total amount of paint used is 20 litres, how many litres of blue paint are used?",
+     "working": "20 * (3 / (3 + 2))"
+    },
+    {
+     "question": "To make a special green paint, a painter mixes blue and green paint in the ratio 4:1. If 15 litres of blue paint are used, how many litres of green paint are used?",
+     "working": "15 * (1 / 4)"
+    },
+    {
+     "question": "A paint mixture uses red and white paint in the ratio 5:3. If 18 litres of white paint are used, how many litres of red paint are used?",
+     "working": "18 * (5 / 3)"
+    },
+    {
+     "question": "A painter mixes orange paint using red and yellow in the ratio 2:7. If 14 litres of yellow paint are used, how many litres of red paint are used?",
+     "working": "14 * (2 / 7)"
+    },
+    {
+     "question": "A mixture of purple and blue paint is made in the ratio 1:4. If the total paint is 30 litres, how many litres of blue paint are used?",
+     "working": "30 * (4 / (1 + 4))"
+    }
+   ]
+  }
+ },
+ "302c91a1679a547d": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "Solve this maths problem:\nA shop packs 27 pencils in each box. How many pencils are in 3 boxes?\n\nFirst say in one short sentence what to do. Then give 'working': the whole calculation as one arithmetic expression, starting from the numbers in the question. Examples: a $40 item with 10% off costs 40 * (1 - 10/100). 3 items at $4 paid with $20 leave 20 - 3 * 4. Use only numbers, + - * / and brackets.",
+  "reply": {
+   "plan": "Multiply the number of pencils per box by the number of boxes.",
+   "working": "27 * 3"
+  }
+ },
+ "1a57b87b937ce28f": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "Solve this maths problem:\nA painter mixes blue and yellow paint in the ratio 3:2. If the total amount of paint used is 20 litres, how many litres of blue paint are used?\n\nFirst say in one short sentence what to do. Then give 'working': the whole calculation as one arithmetic expression, starting from the numbers in the question. Examples: a $40 item with 10% off costs 40 * (1 - 10/100). 3 items at $4 paid with $20 leave 20 - 3 * 4. Use only numbers, + - * / and brackets.",
+  "reply": {
+   "plan": "Find the amount of blue paint by dividing the total paint by the total parts in the ratio and multiplying by the blue paint part.",
+   "working": "20 * (3 / (3 + 2))"
+  }
+ },
+ "997cc4444a6f6be5": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "Solve this maths problem:\nTo make a special green paint, a painter mixes blue and green paint in the ratio 4:1. If 15 litres of blue paint are used, how many litres of green paint are used?\n\nFirst say in one short sentence what to do. Then give 'working': the whole calculation as one arithmetic expression, starting from the numbers in the question. Examples: a $40 item with 10% off costs 40 * (1 - 10/100). 3 items at $4 paid with $20 leave 20 - 3 * 4. Use only numbers, + - * / and brackets.",
+  "reply": {
+   "plan": "Find how many litres of green paint by using the ratio 4:1 and setting up a proportion based on the blue paint amount.",
+   "working": "15 / 4 * 1"
+  }
+ },
+ "6c1982d0aca7f532": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "Solve this maths problem:\nA paint mixture uses red and white paint in the ratio 5:3. If 18 litres of white paint are used, how many litres of red paint are used?\n\nFirst say in one short sentence what to do. Then give 'working': the whole calculation as one arithmetic expression, starting from the numbers in the question. Examples: a $40 item with 10% off costs 40 * (1 - 10/100). 3 items at $4 paid with $20 leave 20 - 3 * 4. Use only numbers, + - * / and brackets.",
+  "reply": {
+   "plan": "Find how many litres of red paint by using the ratio and the given white paint amount.",
+   "working": "18 * (5 / 3)"
+  }
+ },
+ "601f95ed69c96f65": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "Solve this maths problem:\nA painter mixes orange paint using red and yellow in the ratio 2:7. If 14 litres of yellow paint are used, how many litres of red paint are used?\n\nFirst say in one short sentence what to do. Then give 'working': the whole calculation as one arithmetic expression, starting from the numbers in the question. Examples: a $40 item with 10% off costs 40 * (1 - 10/100). 3 items at $4 paid with $20 leave 20 - 3 * 4. Use only numbers, + - * / and brackets.",
+  "reply": {
+   "plan": "Find how much red paint is used by using the ratio 2:7 and setting up a proportion based on the given yellow paint.",
+   "working": "14 * (2 / 7)"
+  }
+ },
+ "32484aa6b106f9b1": {
+  "model": "qwen3:4b-instruct",
+  "prompt": "Solve this maths problem:\nA mixture of purple and blue paint is made in the ratio 1:4. If the total paint is 30 litres, how many litres of blue paint are used?\n\nFirst say in one short sentence what to do. Then give 'working': the whole calculation as one arithmetic expression, starting from the numbers in the question. Examples: a $40 item with 10% off costs 40 * (1 - 10/100). 3 items at $4 paid with $20 leave 20 - 3 * 4. Use only numbers, + - * / and brackets.",
+  "reply": {
+   "plan": "Find the amount of blue paint by dividing the total paint by the total parts in the ratio and multiplying by the blue paint part.",
+   "working": "30 / (1 + 4) * 4"
+  }
+ }
+}
