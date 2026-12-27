@@ -4,7 +4,6 @@ AI agents find each other, prove who they are, and earn trust by making a maths 
 A planner hires a writer and a checker by itself. The network then survives impersonation, fake reviews
 and bad work.
 
-- **Demo video:** [Maths-Network-demo.mp4](Maths-Network-demo.mp4)
 - **Design, attack results and AI log:** [SUBMISSION.md](SUBMISSION.md)
 
 ## Set up
